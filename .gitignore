@@ -1,0 +1,31 @@
+# Entornos virtuales y Python
+venv/
+.venv/
+dogdetector/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secretos y configuraciones locales
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Capturas locales o videos de prueba
+*.mp4
+*.avi
+*.mov
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
